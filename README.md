@@ -6,7 +6,7 @@
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4)
 ![Architecture](https://img.shields.io/badge/Architecture-x86-lightgrey)
 ![Language](https://img.shields.io/badge/Language-C%23-239120)
-![Access](https://img.shields.io/badge/Access-Private-red)
+![Access](https://img.shields.io/badge/Access-Public-blue)
 
 ## Sobre o projeto
 
