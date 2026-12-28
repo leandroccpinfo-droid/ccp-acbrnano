@@ -424,3 +424,118 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# ============================================================
+# CCP_ACBrNano - Security
+# Public repository protection
+# ============================================================
+
+# Internal documentation and legacy materials
+[Ll][Ee][Gg][Aa][Dd][Oo]/
+DOCUMENTACAO_INTERNA/
+private/
+secrets/
+credentials/
+certificates/
+certificados/
+clientes/
+backups/
+
+# Digital certificates and private keys
+*.[Pp][Ff][Xx]
+*.[Pp]12
+*.[Pp][Ee][Mm]
+*.[Kk][Ee][Yy]
+*.[Cc][Ee][Rr]
+*.[Cc][Rr][Tt]
+*.pvk
+*.snk
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Local.json
+appsettings.Production.json
+*.local.json
+*.local.ini
+*.[Ii][Nn][Ii]
+!*.example.ini
+!*.template.ini
+
+# Proprietary binaries and native dependencies
+*.[Dd][Ll][Ll]
+*.[Ee][Xx][Ee]
+*.ocx
+*.bpl
+*.dcu
+*.lib
+*.sys
+
+# Fiscal documents
+*.[Xx][Mm][Ll]
+*.[Pp][Dd][Ff]
+
+# Reviewed synthetic test fixtures only
+!tests/**/Fixtures/Synthetic/**/*.xml
+
+# MSBuild configuration files
+!Directory.Build.props
+!Directory.Build.targets
+!Directory.Packages.props
+
+# Legacy COBOL communication
+[Ee][Nn][Tt].txt
+[Ss][Aa][Ii].txt
+[Ee][Nn][Tt][Rr][Aa][Dd][Aa].txt
+[Ss][Aa][Ii][Dd][Aa].txt
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite3-shm
+*.sqlite3-wal
+
+# Runtime directories
+runtime/
+data/
+logs/
+temp/
+tmp/
+output/
+exports/
+downloads/
+dist/
+
+# Archives and distribution packages
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Local diagnostic files
+*.log
+*.dump
+*.dmp
+*.bak
+*.old
+*.backup
+
+# Local IDE and AI development settings
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+.codex/
+.claude/
+.cursor/
+
+# ============================================================
+# End CCP_ACBrNano - Security
+# ============================================================
